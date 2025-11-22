@@ -1,0 +1,592 @@
+/* Reset e estilos gerais */
+* {
+    margin: 0; /* Remove a margem padrão de todos os elementos */
+    padding: 0; /* Remove o preenchimento padrão de todos os elementos */
+    box-sizing: border-box; /* Faz com que o preenchimento e a borda não aumentem o tamanho do elemento */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a fonte padrão para a página */
+}
+
+:root {
+    --primary: #6a11cb; /* Define uma variável de cor primária */
+    --secondary: #2575fc; /* Define uma variável de cor secundária */
+    --accent: #ff4e8c; /* Define uma variável de cor de destaque */
+    --dark: #1a1a2e; /* Define uma variável de cor escura */
+    --light: #f8f9fa; /* Define uma variável de cor clara */
+    --text: #333; /* Define uma variável de cor de texto */
+}
+
+html {
+    scroll-behavior: smooth; /* Habilita a rolagem suave para âncoras */
+}
+
+body {
+     
+    background-color: rgb(5, 3, 3); /* Define a cor de fundo do corpo da página */
+    color: #f8c6c7; /* Define a cor do texto do corpo da página */
+    line-height: 1.6; /* Define a altura da linha para o texto */
+}
+
+/* Menu de navegação fixo */
+nav {
+    position: fixed; /* Fixa o menu de navegação no topo da página */
+    top: 0; /* Alinha o menu no topo */
+    left: 0; /* Alinha o menu à esquerda */
+    width: 100%; /* Faz com que o menu ocupe toda a largura da tela */
+    background: rgba(6, 6, 15, 0.662); /* Define a cor de fundo do menu com transparência */
+    backdrop-filter: blur(10px); /* Aplica um desfoque no fundo do menu */
+    z-index: 1000; /* Garante que o menu fique acima de outros elementos */
+    padding: 15px 0; /* Adiciona preenchimento superior e inferior ao menu */
+    transition: all 0.3s ease; /* Adiciona uma transição suave para todas as propriedades */
+}
+
+.nav-container {
+    max-width: 1200px; /* Define a largura máxima do conteúdo do menu */
+    margin: 0 auto; /* Centraliza o conteúdo do menu */
+    display: flex; /* Habilita o layout flexbox */
+    justify-content: space-between; /* Distribui o espaço entre os itens do menu */
+    align-items: center; /* Alinha os itens do menu verticalmente */
+    padding: 0 20px; /* Adiciona preenchimento lateral ao conteúdo do menu */
+}
+
+.logo {
+    color: #f9eec9; /* Define a cor do texto do logotipo */
+    font-size: 1.8rem; /* Define o tamanho da fonte do logotipo */
+    font-weight: 700; /* Define a espessura da fonte do logotipo */
+    text-decoration: none; /* Remove o sublinhado do logotipo */
+}
+
+.logo span {
+    color: #f5bc02; /* Define a cor do destaque do logotipo */
+}
+
+.nav-links {
+    display: flex; /* Habilita o layout flexbox para os links de navegação */
+    list-style: none; /* Remove os marcadores da lista */
+}
+
+.nav-links li {
+    margin-left: 30px; /* Adiciona uma margem à esquerda de cada item da lista */
+}
+
+.nav-links a {
+    color: #f9eec9; /* Define a cor do texto dos links de navegação */
+    text-decoration: none; /* Remove o sublinhado dos links de navegação */
+    font-weight: 500; /* Define a espessura da fonte dos links de navegação */
+    transition: color 0.3s; /* Adiciona uma transição suave para a cor do texto */
+}
+
+.nav-links a:hover {
+    color: #c0033f; /* Altera a cor do texto do link ao passar o mouse */
+}
+
+.menu-toggle {
+    display: none; /* Esconde o botão de menu em telas maiores */
+    color: white; /* Define a cor do ícone do menu */
+    font-size: 1.5rem; /* Define o tamanho do ícone do menu */
+    cursor: pointer; /* Altera o cursor para um ponteiro ao passar o mouse */
+}
+
+/* Seção Hero */
+.hero {
+    height: 100vh; /* Define a altura da seção para 100% da altura da tela */
+    background-color: black;/* Define um gradiente de fundo */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha o conteúdo verticalmente */
+    justify-content: center; /* Alinha o conteúdo horizontalmente */
+    text-align: center; /* Centraliza o texto */
+    color: #f8c6c7; /* Define a cor do texto */
+    padding: 0 20px; /* Adiciona preenchimento lateral */
+    margin: 10px; /* Adiciona margem ao redor da seção */
+    box-shadow: #f80202 0px 5px 15px; /* Adiciona uma sombra ao redor da seção */
+    border-radius: 5px;
+}
+
+.hero-content h1 {
+    color: #f8c6c7;
+    font-size: 3.5rem; /* Define o tamanho da fonte do título */
+    margin-bottom: 20px; /* Adiciona uma margem inferior */
+ /* Adiciona uma sombra ao texto */
+}
+
+.hero-content p {
+    font-size: 1.2rem; /* Define o tamanho da fonte do parágrafo */
+    max-width: 600px; /* Define a largura máxima do parágrafo */
+    margin: 0 auto 30px; /* Centraliza o parágrafo e adiciona uma margem inferior */
+}
+
+.btn {
+    display: inline-block; /* Faz com que o botão se comporte como um bloco em linha */
+    padding: 5px 90px; /* Adiciona preenchimento interno ao botão */
+    background: var(--accent); /* Define a cor de fundo do botão */
+    color: rgb(228, 210, 210); /* Define a cor do texto do botão */
+    border-radius: 8px; /* Arredonda as bordas do botão */
+    text-decoration: none; /* Remove o sublinhado do texto do botão */
+    font-weight: 600; /* Define a espessura da fonte do texto do botão */
+    transition: all 0.3s; /* Adiciona uma transição suave para todas as propriedades */
+    border: none; /* Remove a borda do botão */
+    cursor: pointer; /* Altera o cursor para um ponteiro ao passar o mouse */
+}
+
+.btn:hover {
+    transform: translateY(-3px); /* Move o botão para cima ao passar o mouse */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adiciona uma sombra ao botão ao passar o mouse */
+}
+
+/* Seções gerais */
+section {
+   
+    margin: 20px; /* Adiciona margem ao redor das seções */
+    padding: 100px 20px; /* Adiciona preenchimento superior e inferior às seções */
+    transition: all 0.3s; /* Adiciona uma transição suave para todas as propriedades */
+    border-radius: 5px; /* Arredonda as bordas das seções */
+    box-shadow: 0 5px 15px #f80202; /* Adiciona uma sombra ao redor das seções */
+}
+
+.section-title {
+    text-align: center; /* Centraliza o título da seção */
+    margin-bottom: 60px; /* Adiciona uma margem inferior */
+}
+
+.section-title h2 {
+    font-size: 2.5rem; /* Define o tamanho da fonte do título da seção */
+    margin-bottom: 15px; /* Adiciona uma margem inferior */
+    position: relative; /* Define a posição como relativa para o pseudo-elemento */
+    display: inline-block; /* Faz com que o título se comporte como um bloco em linha */
+}
+
+.section-title h2::after {
+    content: ''; /* Adiciona um pseudo-elemento */
+    position: absolute; /* Define a posição como absoluta */
+    bottom: -10px; /* Posiciona o pseudo-elemento abaixo do título */
+    left: 50%; /* Centraliza o pseudo-elemento horizontalmente */
+    transform: translateX(-50%); /* Centraliza o pseudo-elemento horizontalmente */
+    width: 80px; /* Define a largura do pseudo-elemento */
+    height: 4px; /* Define a altura do pseudo-elemento */
+    background: linear-gradient(to right, var(--primary), var(--secondary)); /* Define um gradiente de fundo para o pseudo-elemento */
+}
+
+/* Seção Sobre */
+.about {
+    background-color: #0b0404; /* Define a cor de fundo da seção */
+}
+
+.about-content {
+    max-width: 1200px; /* Define a largura máxima do conteúdo */
+    margin: 0 auto; /* Centraliza o conteúdo */
+    display: grid; /* Habilita o layout de grade */
+    grid-template-columns: 1fr 1fr; /* Cria duas colunas de tamanho igual */
+    gap: 50px; /* Adiciona um espaçamento entre as colunas */
+    align-items: center; /* Alinha os itens verticalmente */
+    
+}
+
+.about-text h3 {
+    font-size: 1.8rem; /* Define o tamanho da fonte do subtítulo */
+    margin-bottom: 20px; /* Adiciona uma margem inferior */
+    color: #f48688; /* Define a cor do texto */
+}
+
+.about-text p {
+    margin-bottom: 20px; /* Adiciona uma margem inferior */
+}
+
+.about-image {
+    border-radius: 5px; /* Arredonda as bordas da imagem */
+    overflow: hidden; /* Esconde o conteúdo que transborda */
+    
+  
+}
+
+.about-image img {
+    max-width: 50%; /* Faz com que a imagem ocupe toda a largura do contêiner */
+    max-height: 50%; /* Mantém a proporção da imagem */
+    display: block; /* Remove o espaço extra abaixo da imagem */
+    transition: transform 0.5s; /* Adiciona uma transição suave para a transformação */
+    border-radius: 5px;
+}
+
+.about-image:hover img {
+    border-radius: 5px;
+    transform: scale(1.05); /* Aumenta o tamanho da imagem ao passar o mouse */
+}
+
+/* Seção Galeria */
+.gallery {
+    background-color: #0b0404; /* Define a cor de fundo da seção */
+}
+
+.gallery-filter {
+    display: flex; /* Habilita o layout flexbox */
+    justify-content: center; /* Centraliza os botões de filtro */
+    flex-wrap: wrap; /* Permite que os botões quebrem para a próxima linha */
+    margin-bottom: 40px; /* Adiciona uma margem inferior */
+}
+
+.filter-btn {
+    padding: 8px 20px; /* Adiciona preenchimento interno aos botões */
+    margin: 5px; /* Adiciona uma margem externa aos botões */
+    background: rgb(240, 150, 150); /* Define a cor de fundo dos botões */
+    border: none; /* Remove a borda dos botões */
+    border-radius: 5px; /* Arredonda as bordas dos botões */
+    cursor: pointer; /* Altera o cursor para um ponteiro ao passar o mouse */
+    font-weight: 500; /* Define a espessura da fonte dos botões */
+    transition: all 0.3s; /* Adiciona uma transição suave para todas as propriedades */
+}
+
+.filter-btn:hover {
+    transform: translateY(-3px); /* Move o botão para cima ao passar o mouse */
+    background: var(--accent); /* Altera a cor de fundo do botão ao passar o mouse */
+    color: rgb(165, 33, 33); /* Altera a cor do texto do botão ao passar o mouse */
+}
+.filter-btn.active{
+    background: #ed3c3c; /* Altera a cor de fundo do botão ativo */
+    color: white; /* Altera a cor do texto do botão ativo */
+}
+
+.filter-btn:hover {
+    background: #cba311; /* Altera a cor de fundo do botão ativo ou ao passar o mouse */
+    color: white; /* Altera a cor do texto do botão ativo ou ao passar o mouse */
+}
+
+.gallery-grid {
+    max-width: 1200px; /* Define a largura máxima da grade */
+    margin: 0 auto; /* Centraliza a grade */
+    display: grid; /* Habilita o layout de grade */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Cria colunas responsivas */
+    gap: 25px; /* Adiciona um espaçamento entre os itens da grade */
+}
+
+.gallery-item {
+    border-radius: 10px; /* Arredonda as bordas dos itens da galeria */
+    overflow: hidden; /* Esconde o conteúdo que transborda */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra */
+    transition: transform 0.3s; /* Adiciona uma transição suave para a transformação */
+    position: relative; /* Define a posição como relativa para o overlay */
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px); /* Move o item para cima ao passar o mouse */
+}
+
+.gallery-item img {
+    width: 100%; /* Faz com que a imagem ocupe toda a largura do contêiner */
+    height: 250px; /* Define a altura da imagem */
+    object-fit: cover; /* Garante que a imagem cubra todo o espaço sem distorcer */
+    display: block; /* Remove o espaço extra abaixo da imagem */
+}
+
+.gallery-overlay {
+    position: absolute; /* Define a posição como absoluta */
+    bottom: 0; /* Posiciona o overlay na parte inferior */
+    left: 0; /* Alinha o overlay à esquerda */
+    right: 0; /* Alinha o overlay à direita */
+    background: rgba(0, 0, 0, 0.7); /* Define a cor de fundo do overlay com transparência */
+    color: white; /* Define a cor do texto do overlay */
+    padding: 15px; /* Adiciona preenchimento interno ao overlay */
+    transform: translateY(100%); /* Esconde o overlay abaixo do item */
+    transition: transform 0.3s; /* Adiciona uma transição suave para a transformação */
+}
+
+.gallery-item:hover .gallery-overlay {
+    transform: translateY(0); /* Mostra o overlay ao passar o mouse */
+}
+
+/* Seção Projetos */
+.projects {
+    background-color: var(--dark); /* Define a cor de fundo da seção */
+    color: white; /* Define a cor do texto */
+}
+
+.projects-grid {
+    max-width: 1200px; /* Define a largura máxima da grade */
+    margin: 0 auto; /* Centraliza a grade */
+    display: grid; /* Habilita o layout de grade */
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); /* Cria colunas responsivas */
+    gap: 30px; /* Adiciona um espaçamento entre os itens da grade */
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.1); /* Define a cor de fundo do card com transparência */
+    border-radius: 10px; /* Arredonda as bordas do card */
+    overflow: hidden; /* Esconde o conteúdo que transborda */
+    transition: transform 0.3s; /* Adiciona uma transição suave para a transformação */
+}
+
+.project-card:hover {
+    transform: translateY(-10px); /* Move o card para cima ao passar o mouse */
+}
+
+.project-image {
+    height: 200px; /* Define a altura da imagem do projeto */
+    overflow: hidden; /* Esconde o conteúdo que transborda */
+}
+
+.project-image img {
+    width: 100%; /* Faz com que a imagem ocupe toda a largura do contêiner */
+    height: 100%; /* Faz com que a imagem ocupe toda a altura do contêiner */
+    object-fit: cover; /* Garante que a imagem cubra todo o espaço sem distorcer */
+    transition: transform 0.5s; /* Adiciona uma transição suave para a transformação */
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.1); /* Aumenta o tamanho da imagem ao passar o mouse */
+}
+
+.project-info {
+    padding: 20px; /* Adiciona preenchimento interno às informações do projeto */
+}
+
+.project-info h3 {
+    margin-bottom: 10px; /* Adiciona uma margem inferior */
+    font-size: 1.3rem; /* Define o tamanho da fonte do título */
+}
+
+/* Seção Contato */
+.contact {
+  background-color: #0b0404;
+  /* Define a cor de fundo da seção */
+  min-height: 100vh; /* Centraliza o conteúdo verticalmente dentro da seção se houver espaço suficiente */
+  display: flex;
+  /* Habilita o layout flexbox */
+  flex-direction: column;
+  /* Alinha os itens em uma coluna */
+  justify-content: center;
+    /* Centraliza os itens verticalmente */
+    padding: 50px 0; /* Adiciona preenchimento superior e inferior */
+}
+
+.contact-container {
+    max-width: 1200px; /* Define a largura máxima do conteúdo */
+    margin: 0 auto; /* Centraliza o conteúdo */
+    display: grid; /* Habilita o layout de grade */
+    grid-template-columns: 1fr 1fr; /* Cria duas colunas de tamanho igual */
+    gap: 50px; /* Adiciona um espaçamento entre as colunas */
+    padding: 0 20px; /* Adiciona preenchimento lateral */
+}
+
+.contact-info h3 {
+    font-size: 1.8rem; /* Define o tamanho da fonte do subtítulo */
+    margin-bottom: 10px; /* Adiciona uma margem inferior */
+}
+
+.contact-details {
+    margin-bottom: 30px; /* Adiciona uma margem inferior */
+}
+
+.contact-item {
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente */
+    margin-bottom: 15px; /* Adiciona uma margem inferior */
+}
+
+.contact-item i {
+    width: 40px; /* Define a largura do ícone */
+    height: 40px; /* Define a altura do ícone */
+    background: var(--primary); /* Define a cor de fundo do ícone */
+    color: white; /* Define a cor do ícone */
+    border-radius: 50%; /* Arredonda as bordas do ícone para criar um círculo */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha o ícone verticalmente */
+    justify-content: center; /* Alinha o ícone horizontalmente */
+    margin-right: 15px; /* Adiciona uma margem à direita do ícone */
+}
+
+.social-links {
+    display: flex; /* Habilita o layout flexbox */
+    gap: 15px; /* Adiciona um espaçamento entre os links sociais */
+}
+
+.social-links a {
+    width: 40px; /* Define a largura do link social */
+    height: 40px; /* Define a altura do link social */
+    background: var(--primary); /* Define a cor de fundo do link social */
+    color: white; /* Define a cor do ícone do link social */
+    border-radius: 50%; /* Arredonda as bordas do link social para criar um círculo */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha o ícone verticalmente */
+    justify-content: center; /* Alinha o ícone horizontalmente */
+    text-decoration: none; /* Remove o sublinhado do link social */
+    transition: all 0.3s; /* Adiciona uma transição suave para todas as propriedades */
+}
+
+.social-links a:hover {
+    background: var(--accent); /* Altera a cor de fundo do link social ao passar o mouse */
+    transform: translateY(-5px); /* Move o link social para cima ao passar o mouse */
+}
+
+.contact-form {
+    background: rgba(226, 132, 219, 0.499); /* Define a cor de fundo do formulário */
+    padding: 20px; /* Adiciona preenchimento interno ao formulário */
+    border-radius: 10px; /* Arredonda as bordas do formulário */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra ao formulário */
+}
+
+.form-group {
+    margin-bottom: 20px; /* Adiciona uma margem inferior ao grupo de formulário */
+}
+
+.form-group label {
+    display: block; /* Faz com que o rótulo ocupe toda a largura */
+    margin-bottom: 8px; /* Adiciona uma margem inferior ao rótulo */
+    font-weight: 500; /* Define a espessura da fonte do rótulo */
+}
+
+.form-control {
+    background-color: #edf4866c;
+    width: 100%; /* Faz com que o campo de formulário ocupe toda a largura */
+    padding: 12px 15px; /* Adiciona preenchimento interno ao campo de formulário */
+    border: none; /* Adiciona uma borda ao campo de formulário */
+    border-radius: 5px; /* Arredonda as bordas do campo de formulário */
+    font-size: 1rem; /* Define o tamanho da fonte do campo de formulário */
+    transition: border 0.3s; /* Adiciona uma transição suave para a borda */
+}
+
+.form-control:focus {
+    border-color: var(--primary); /* Altera a cor da borda ao focar no campo */
+    outline: none; /* Remove o contorno padrão do foco */
+}
+
+textarea.form-control {
+    min-height: 150px; /* Define a altura mínima da área de texto */
+    resize: vertical; /* Permite que a área de texto seja redimensionada verticalmente */
+}
+
+.form-buttons {
+    display: flex; /* Habilita o layout flexbox */
+    gap: 15px; /* Adiciona um espaçamento entre os botões */
+}
+
+.btn-whatsapp {
+    background: #25D366; /* Define a cor de fundo do botão do WhatsApp */
+}
+
+/* Rodapé */
+footer {
+    background: #0b0404; /* Define a cor de fundo do rodapé */
+    color: #f4afb1; /* Define a cor do texto do rodapé */
+    text-align: center; /* Centraliza o texto do rodapé */
+    padding: 30px 20px; /* Adiciona preenchimento interno ao rodapé */
+}
+
+.footer-content {
+    max-width: 1200px; /* Define a largura máxima do conteúdo do rodapé */
+    margin: 0 auto; /* Centraliza o conteúdo do rodapé */
+}
+
+.footer-logo {
+    font-size: 2rem; /* Define o tamanho da fonte do logotipo do rodapé */
+    margin-bottom: 20px; /* Adiciona uma margem inferior ao logotipo do rodapé */
+}
+
+.footer-links {
+    display: flex; /* Habilita o layout flexbox */
+    justify-content: center; /* Centraliza os links do rodapé */
+    flex-wrap: wrap; /* Permite que os links quebrem para a próxima linha */
+    margin-bottom: 20px; /* Adiciona uma margem inferior aos links do rodapé */
+}
+
+.footer-links a {
+    color: #f48688; /* Define a cor do texto dos links do rodapé */
+    margin: 0 15px; /* Adiciona uma margem lateral aos links do rodapé */
+    text-decoration: none; /* Remove o sublinhado dos links do rodapé */
+    transition: color 0.3s; /* Adiciona uma transição suave para a cor do texto */
+}
+
+.footer-links a:hover {
+    color: var(--accent); /* Altera a cor do texto do link ao passar o mouse */
+}
+
+.copyright {
+    margin-top: 20px; /* Adiciona uma margem superior ao texto de direitos autorais */
+    font-size: 0.9rem; /* Define o tamanho da fonte do texto de direitos autorais */
+    opacity: 0.7; /* Define a opacidade do texto de direitos autorais */
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+
+    .menu-toggle {
+        display: block; /* Mostra o botão de menu em telas menores */
+    }
+
+    .nav-links {
+        position: fixed; /* Fixa o menu de navegação */
+        top: 75px; /* Posiciona o menu abaixo do cabeçalho */
+        right: 0; /* Alinha o menu à direita */
+        width: 30%; /* Define a largura do menu */
+        height: calc(52vh - 100px); /* Calcula a altura do menu */
+        background-color: rgba(168, 64, 243, 0.355); /* Define a cor de fundo do menu com transparência */
+        flex-direction: column; /* Empilha os links verticalmente */
+        align-items: center; /* Centraliza os links horizontalmente */
+        justify-content: flex-start; /* Alinha os links no topo */
+        padding: 0px; /* Remove o preenchimento */
+        transition: all 0.5s ease; /* Adiciona uma transição suave */
+        border-radius: 8px; /*Arredonda as bordas dos quatro cantos*/
+        border-bottom-right-radius: 8px; /* Arredonda a borda inferior direita */
+        border-bottom-left-radius: 8px; /* Arredonda a borda inferior esquerda */
+        transform: translateX(100%); /* Esconde o menu fora da tela */
+    }
+
+    .nav-links.active {
+        transform: translateX(0); /* Mostra o menu na tela */
+    }
+
+    .nav-links li {
+        margin: 15px 0; /* Adiciona uma margem vertical aos itens da lista */
+    }
+
+    .link {
+        padding: 4px; /* Adiciona preenchimento interno ao link */
+        border-radius: 8px; /* Arredonda as bordas do link */
+        transition: color 0.3s; /* Adiciona uma transição suave para a cor do texto */
+    }
+
+    .about-content,
+    .contact-container {
+        grid-template-columns: 1fr; /* Altera o layout para uma única coluna */
+    }
+
+    .about-image {
+        order: -1; /* Altera a ordem da imagem */
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem; /* Reduz o tamanho da fonte do título */
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.2rem; /* Reduz o tamanho da fonte do título */
+    }
+
+    .section-title h2 {
+        font-size: 2rem; /* Reduz o tamanho da fonte do título da seção */
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Ajusta as colunas da galeria */
+    }
+
+    .form-buttons {
+        flex-direction: column; /* Empilha os botões do formulário verticalmente */
+    }
+}
+
+@media (max-width: 576px) {
+    .nav-links {
+        width: 100%; /* Faz com que o menu ocupe toda a largura */
+    }
+
+    .hero-content h1 {
+        font-size: 1.rem; /* Reduz o tamanho da fonte do título */
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr; /* Altera o layout da galeria para uma única coluna */
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr; /* Altera o layout dos projetos para uma única coluna */
+    }
+}
