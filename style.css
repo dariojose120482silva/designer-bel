@@ -56,7 +56,7 @@ nav {
 }
 
 .logo span {
-    color: #f5bc02; /* Define a cor do destaque do logotipo */
+    color: #f285e3; /* Define a cor do destaque do logotipo */
 }
 
 .nav-links {
@@ -257,6 +257,9 @@ section {
 }
 
 .gallery-item {
+    object-fit: cover; /* Garante que a imagem cubra todo o espaço sem distorcer */
+    height: 350px; /* Define a altura do item da galeria */
+    
     border-radius: 10px; /* Arredonda as bordas dos itens da galeria */
     overflow: hidden; /* Esconde o conteúdo que transborda */
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra */
@@ -271,7 +274,8 @@ section {
 .gallery-item img {
     width: 100%; /* Faz com que a imagem ocupe toda a largura do contêiner */
     height: 250px; /* Define a altura da imagem */
-    object-fit: cover; /* Garante que a imagem cubra todo o espaço sem distorcer */
+    height: 100%; /* Faz com que a imagem ocupe toda a altura do contêiner */
+   
     display: block; /* Remove o espaço extra abaixo da imagem */
 }
 
